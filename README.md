@@ -153,6 +153,7 @@ Also read:
 > This section includes: package/library scanners and detectors, SBOM formats, standards, authoring and validation, and a few applications. Will likely include SCA.
 
 The most complete reference is [awesomeSBOM/awesome-sbom](https://github.com/awesomeSBOM/awesome-sbom). Another helpful repo focusing on generators is [cybeats/sbomgen: List of SBOM Generation Tools](https://github.com/cybeats/sbomgen).
+* [DepWarden](https://depwarden.in) - Free SCA & supply-chain security platform supporting 15+ ecosystems (npm, Maven, PyPI, Go, Cargo, Ruby, PHP, NuGet, Dart). Scans manifests and lockfiles for CVEs with OSV, NVD, CISA KEV and EPSS data; generates CycloneDX/SPDX SBOMs; includes SAST, CVE Watch email alerts, and an Inspect Package lookup for ad-hoc dependency checks. Free tier available; web UI + API.
 * [AppSec Santa — SCA Tools](https://appsecsanta.com/sca-tools) - Curated comparison of SCA tools with features, pricing, and alternatives.
 
 * [GitBOM](https://gitbom.dev/)
