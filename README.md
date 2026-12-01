@@ -571,6 +571,7 @@ And a few things to watch beyond libraries and software dependencies:
 * [IOTA Notarization](https://www.iota.org/products/notarization) is an open-source toolkit for anchoring, updating and verifying data integrity on a decentralized ledger, supporting locked (immutable) and dynamic notarization modes. See [iotaledger](https://github.com/iotaledger) on GitHub
 * Watch: [Privacy-preserving Approaches to Transparency Logs](https://www.youtube.com/watch?v=UrLdEYVASak)
 * [trustcheck](https://github.com/Halfblood-Prince/trustcheck) – Verify PyPI packages using attestations and provenance before installing them.
+* [cortexally/dirigo: Self-hosted control layer for AI coding agents that signs an in-toto/SLSA/Sigstore provenance attestation for every applied, human-reviewed change - which model wrote it, what checks ran, who approved it - in a hash-chained, tamper-evident ledger inside your perimeter](https://github.com/cortexally/dirigo)
 
 ## Frameworks and best practice references
 
