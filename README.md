@@ -571,6 +571,7 @@ And a few things to watch beyond libraries and software dependencies:
 * [IOTA Notarization](https://www.iota.org/products/notarization) is an open-source toolkit for anchoring, updating and verifying data integrity on a decentralized ledger, supporting locked (immutable) and dynamic notarization modes. See [iotaledger](https://github.com/iotaledger) on GitHub
 * Watch: [Privacy-preserving Approaches to Transparency Logs](https://www.youtube.com/watch?v=UrLdEYVASak)
 * [trustcheck](https://github.com/Halfblood-Prince/trustcheck) – Verify PyPI packages using attestations and provenance before installing them.
+- [Vestige](https://github.com/samvallad33/vestige) - Local-first Rust engine that signs coding-agent test witnesses as in-toto Statement v1 DSSE envelopes (`did:key`) and verifies proof-carrying pull requests offline in CI.
 
 ## Frameworks and best practice references
 
