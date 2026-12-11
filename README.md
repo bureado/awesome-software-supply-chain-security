@@ -270,6 +270,8 @@ The most complete reference is [awesomeSBOM/awesome-sbom](https://github.com/awe
 * [trustification/AIBOM-generator: Generate AI Bills of Materials for Hugging Face models](https://github.com/trustification/AIBOM-generator), documenting AI model dependencies and provenance
 * [Trusera/ai-bom: AI Bill of Materials generator for agent workflows](https://github.com/Trusera/ai-bom), scanning n8n, LangGraph, and CrewAI workflows for AI components and generating SBOM output in CycloneDX and SPDX formats
 * [Lab700xOrg/aisbom: Static malware and license scanner for ML model files](https://github.com/Lab700xOrg/aisbom), disassembling Pickle bytecode and parsing SafeTensors/GGUF binary headers to detect RCE-capable payloads and license risks before model load; generates CycloneDX/SPDX SBOMs and supports remote HTTP-range scanning of Hugging Face models with no weights downloaded.
+* [HailBytes/sbom-scan-action: GitHub Action that scans CycloneDX/SPDX SBOMs with OSV, CISA KEV and EPSS, uploads SARIF to code scanning and gates releases](https://github.com/HailBytes/sbom-scan-action)
+* [HailBytes/sbom-diff: Diff two CycloneDX or SPDX SBOMs and report dependency changes and newly introduced CVEs](https://github.com/HailBytes/sbom-diff)
  
 More interesting resources:
 
