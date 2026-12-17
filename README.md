@@ -300,6 +300,8 @@ A few open source projects are documenting, in public, how they acquire dependen
 - [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with integrated supply chain security (SBOM, SLSA, Sigstore/Cosign, Kyverno policy), CNCF Sandbox project.
 * [nelsonduarte/capa-language: A capability-typed programming language whose compiler emits CycloneDX 1.5, SPDX 2.3, CycloneDX VEX, and SLSA L1 provenance directly from function signatures, with per-function granularity for declared capabilities (Fs/Net/Env/...) and user-defined capabilities. Includes a worked example of sandboxing LLM agent tool-use via the type system](https://github.com/nelsonduarte/capa-language)
 
+* [zybric/cravigil-sbom-action](https://github.com/zybric/cravigil-sbom-action) - Open-source (MIT) GitHub Action (`v1.1.0`) for EU Cyber Resilience Act (CRA) Article 14 readiness: scores CycloneDX/SPDX SBOMs against BSI TR-03183-2, checks dependencies against live ENISA EUVD, CISA KEV, and OSV.dev, and outputs SARIF alerts and step summaries.
+
 ### Vulnerability information exchange
 
 * [OSV](https://osv.dev/)
