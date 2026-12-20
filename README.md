@@ -41,6 +41,7 @@ Using this lens we can identify a large group of "subjects" (dependencies), dist
 * [trailofbits/deptective: Automatically determines native dependencies required to run arbitrary programs by observing file access attempts and iteratively installing missing dependencies](https://github.com/trailofbits/deptective)
 * Read: [HyperRes: A Formal System for Cross-Ecosystem Dependency Resolution](https://arxiv.org/abs/2506.10803), addressing multi-lingual projects by enabling versioned dependency resolution across language ecosystems without requiring users to shift package managers
 * [Open Source Insights](https://deps.dev/)
+* [getnib/depradar: Free GitHub Action that generates a weekly dependency risk, GHSA advisory and repository-health digest (REPORT.md + feed.json) from live api.github.com data](https://github.com/getnib/depradar)
 * [guacsec/guac: GUAC aggregates software security metadata into a high fidelity graph database.](https://github.com/guacsec/guac)
 * [ArcadeDB](https://arcadedb.com/supply-chain.html) - Open-source (Apache 2.0) multi-model graph database for supply chain traceability: multi-tier provenance tracking via native graph traversal (e.g. `MATCH (p:Product)-[:SOURCED_FROM*1..5]->(s:Supplier)`), supplier relationship graphs, and real-time anomaly detection across complex supply networks.
 * [package-url/purl-spec: A minimal specification for purl aka. a package &quot;mostly universal&quot; URL, join the discussion at https://gitter.im/package-url/Lobby](https://github.com/package-url/purl-spec)
