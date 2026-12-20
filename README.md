@@ -154,6 +154,7 @@ Also read:
 
 The most complete reference is [awesomeSBOM/awesome-sbom](https://github.com/awesomeSBOM/awesome-sbom). Another helpful repo focusing on generators is [cybeats/sbomgen: List of SBOM Generation Tools](https://github.com/cybeats/sbomgen).
 * [AppSec Santa — SCA Tools](https://appsecsanta.com/sca-tools) - Curated comparison of SCA tools with features, pricing, and alternatives.
+* [Dependency Radar: local-first SCA that traces each vulnerable dependency copy back to the direct dependency you control](https://github.com/phil-on1407/dependency-radar)
 
 * [GitBOM](https://gitbom.dev/)
   * Also: [git-bom/bomsh: bomsh is collection of tools to explore the GitBOM idea](https://github.com/git-bom/bomsh#Reproducible-Build-and-Bomsh)
