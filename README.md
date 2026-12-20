@@ -356,6 +356,7 @@ A few open source projects are documenting, in public, how they acquire dependen
 * See the [Vulnerability Management](https://open-docs.neuvector.com/scanning/scanning/vulnerabilities) in the NeuVector Docs for integration examples in container scenarios
 * [noqcks/xeol: An end-of-life (EOL) package scanner for container images, systems, and SBOMs](https://github.com/noqcks/xeol)
 * [mchmarny/vimp: Compare data from multiple vulnerability scanners to get a more complete picture of potential exposures.](https://github.com/mchmarny/vimp)
+* [zwanski2019/forkgap: Given a CVE, GHSA or fix commit, checks release branches, release-line tags, forks and vendored copies of the fixed files and reports which still carry the vulnerable code](https://github.com/zwanski2019/forkgap)
 
 A dedicated section on VEX reads:
 
