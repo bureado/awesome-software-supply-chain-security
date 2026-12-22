@@ -356,6 +356,7 @@ A few open source projects are documenting, in public, how they acquire dependen
 * See the [Vulnerability Management](https://open-docs.neuvector.com/scanning/scanning/vulnerabilities) in the NeuVector Docs for integration examples in container scenarios
 * [noqcks/xeol: An end-of-life (EOL) package scanner for container images, systems, and SBOMs](https://github.com/noqcks/xeol)
 * [mchmarny/vimp: Compare data from multiple vulnerability scanners to get a more complete picture of potential exposures.](https://github.com/mchmarny/vimp)
+* [VoxellInc/cve-conflict-benchmark: Multi-Authority CVE Conflict & NVD Enrichment Lag Benchmark](https://github.com/VoxellInc/cve-conflict-benchmark) (CC-BY-4.0 dataset and Apache-2.0 Go scanner measuring CNA vs NIST NVD CVSS and CWE disagreements and NVD enrichment gaps, including on CISA KEV entries, plus a 40-case CVE, KEV and OpenVEX v0.2.0 LLM benchmark across 5 tracks with results at [vciy.com/leaderboard](https://vciy.com/leaderboard))
 
 A dedicated section on VEX reads:
 
