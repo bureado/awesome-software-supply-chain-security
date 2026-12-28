@@ -370,6 +370,7 @@ A dedicated section on VEX reads:
   * [VEX! or... How to Reduce CVE Noise With One Simple Trick!](https://www.youtube.com/watch?v=OWAn3ynhyzQ) by Frederick Kautz
   * [Vulnerability Exploitability eXchange (VEX) - Status Justifications](https://www.cisa.gov/sites/default/files/publications/VEX_Status_Justification_Jun22.pdf)
 * [Real-time VEX](https://tomalrichblog.blogspot.com/2022/09/real-time-vex.html?m=1)
+* [NeuramanceHQ/eu-cra-vuln-sbom-ci-gate](https://github.com/NeuramanceHQ/eu-cra-vuln-sbom-ci-gate) - Zero-dependency GitHub Action with a freestanding 0-import Idris 2 Wasm64 kernel validating EU Cyber Resilience Act Art. 14 vulnerability SLAs, CycloneDX/SPDX SBOMs, OpenVEX/CSAF VEX, and KEV release gates (SARIF 2.1.0).
 
 Also see:
 
