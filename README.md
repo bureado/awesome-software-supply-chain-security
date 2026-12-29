@@ -149,6 +149,7 @@ Also read:
 * Several interesting concepts in: [Shopify/seer-prototype: Security Expert Elicitation of Risks](https://github.com/Shopify/seer-prototype/tree/main)
 
 ### SCA and SBOM
+- [BloodVessel](https://github.com/z99wE/BloodVessel) - Native container engine (Blood language): verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, re-hash on read, verified rootfs assembly. 0.8 MB static binary, no daemon. MIT.
 
 > This section includes: package/library scanners and detectors, SBOM formats, standards, authoring and validation, and a few applications. Will likely include SCA.
 
