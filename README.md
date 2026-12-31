@@ -425,6 +425,7 @@ Also see:
     * Or [npm-audit](https://docs.npmjs.com/cli/v8/commands/npm-audit)
       * Also see [snyk-labs/snync: Mitigate security concerns of Dependency Confusion supply chain security risks](https://github.com/snyk-labs/snync)
       * And [lirantal/lockfile-lint: Lint an npm or yarn lockfile to analyze and detect security issues](https://github.com/lirantal/lockfile-lint)
+      * And [vovanmix-oss/lockguard-ci: Zero-dependency npm/pnpm/bun lockfile supply-chain CI gate checking publish-age cool-offs, new postinstall scripts, SHA-512 integrity, and typosquats with SARIF 2.1.0 output](https://github.com/vovanmix-oss/lockguard-ci)
       * And [KoblerS/np-audit: Static security analyzer for npm packages detecting obfuscated lifecycle scripts, known vulnerabilities, and malicious patterns before installation, with zero dependencies and drop-in `npm install`/`npm ci` replacement](https://github.com/KoblerS/np-audit)
       * [KTH-LangSec/nodeshield: Runtime enforcement of SBOMs and Capabilities Bill of Materials (CBOM) for Node.js to prevent supply chain attacks](https://github.com/KTH-LangSec/nodeshield)
 * [chains-project/goleash: eBPF-based runtime policy enforcement for Go applications, enforcing least privilege at the package level to detect and block malicious behavior from compromised dependencies](https://github.com/chains-project/goleash)
