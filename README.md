@@ -581,6 +581,7 @@ And a few things to watch beyond libraries and software dependencies:
 * Watch: [Privacy-preserving Approaches to Transparency Logs](https://www.youtube.com/watch?v=UrLdEYVASak)
 * [trustcheck](https://github.com/Halfblood-Prince/trustcheck) – Verify PyPI packages using attestations and provenance before installing them.
 
+* [BloodSugar](https://github.com/z99wE/BloodSugar) - Release tooling for Blood programs with npm provenance attestations and SHA-256 checksums embedded in the installers: one git tag cross-builds macOS/Linux/Windows.
 ## Frameworks and best practice references
 
 > This section includes: reference architectures and authoritative compilations of supply chain attacks and the emerging categories.
