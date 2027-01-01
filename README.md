@@ -512,6 +512,8 @@ And a few things to watch beyond libraries and software dependencies:
 * [keylime/keylime: A CNCF Project to Bootstrap &amp; Maintain Trust on the Edge / Cloud and IoT](https://github.com/keylime/keylime)
 * [parallaxsecond/parsec: Platform AbstRaction for SECurity service](https://github.com/parallaxsecond/parsec)
 * [TPM Carte Blanche-resistant Boot Attestation](https://www.dlp.rip/tcb-attestation)
+* [pci-643-script-inventory-action](https://github.com/kkhomej33-netizen/pci-643-script-inventory-action) - Zero-dependency Python CLI and GitHub Action that snapshots client-side checkout `<script src>` inventories, SHA-384 SRI hashes, and HTTP security header diffs against a git baseline for PCI DSS v4.0.1 Requirements 6.4.3 and 11.6.1.
+* [fda-dwpe-redlist-diff](https://github.com/kkhomej33-netizen/fda-dwpe-redlist-diff) - Zero-dependency Python CLI and GitHub Action that tracks daily supplier additions and removals across U.S. FDA Detention Without Physical Examination (DWPE) Import Alert red lists and openFDA enforcement records using conditional ETag/Last-Modified fetches.
 
 ## Identity, signing and provenance
 
