@@ -306,6 +306,7 @@ A few open source projects are documenting, in public, how they acquire dependen
 * [VeriSBOM](https://verisbom.com) ([CLI](https://github.com/karimdjermoun-svg/verisbom-cli)) - CycloneDX and SPDX SBOM validator checking NTIA Minimum Elements, EU Cyber Resilience Act (CRA), and FDA 524B compliance via web, MIT-licensed CLI (`npx verisbom-cli`), and MCP server.
 
 * [zybric/cravigil-sbom-action](https://github.com/zybric/cravigil-sbom-action) - Open-source (MIT) GitHub Action (`v1.1.0`) for EU Cyber Resilience Act (CRA) Article 14 readiness: scores CycloneDX/SPDX SBOMs against BSI TR-03183-2, checks dependencies against live ENISA EUVD, CISA KEV, and OSV.dev, and outputs SARIF alerts and step summaries.
+
 * [Liebreich-Software/cra-sbom-guard-action](https://github.com/Liebreich-Software/cra-sbom-guard-action) - Open-source (MIT), zero-dependency offline GitHub Action for EU Cyber Resilience Act (CRA) SBOM gating: emits CycloneDX 1.6, SPDX 2.3, and SARIF 2.1.0 across 7 lockfile formats, checks pinned offline CISA KEV/ENISA EUVD snapshots, flags Annex VII 90d vs. 3,652d retention gaps, and runs redacted secret scanning.
 
 ### Vulnerability information exchange
